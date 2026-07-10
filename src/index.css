@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import "tailwindcss";
+
+
+@theme {
+  --breakpoint-sm: 570px;
+  --breakpoint-md: 770px;
+  --breakpoint-lg: 1020px;
+  --breakpoint-xl:1300px;
+  --breakpoint-xxl:1500px;
+  --color-primary:#734BDF;
+  -- font-Onest:"Open Sans", sans-serif;
+
+}
+@utility container{
+  @apply mx-auto
+}
