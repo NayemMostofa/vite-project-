@@ -7,6 +7,9 @@ import Introducing from '../components/Introducing'
 import Event from '../components/Event'
 import LogoSlider from '../components/LogoSlider'
 import Discover from '../components/Discover'
+import Vedio from '../components/Vedio'
+import Explore from '../components/Explore'
+import Fotter from '../components/Footer'
 
 
 
@@ -24,6 +27,11 @@ const Home = () => {
       <Introducing/>
        <Event />
        <Discover />
+       <Vedio />
+
+
+       <Explore />
+       <Fotter />
     
     </>
   )

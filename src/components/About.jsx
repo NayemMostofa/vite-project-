@@ -24,6 +24,7 @@ const About = () => {
             <SecHead 
               title="About Us"
               heading="Behind this event"
+              
             />
 
             <p className="leading-[25.6px] text-[#737681] py-11 w-165.75">

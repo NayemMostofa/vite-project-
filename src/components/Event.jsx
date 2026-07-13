@@ -19,7 +19,7 @@ const Event = () => {
           <SecHead
             title="Our Event Schedule"
             heading="Explore the complete schedule for our event"
-            className="text-white text-center"
+            className="text-white text-center w-187.25 mx-auto"
             titlecss="justify-center"
             bgCss="bg-white"
           />

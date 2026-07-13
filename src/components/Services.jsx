@@ -18,8 +18,9 @@ const Services = () => {
             <SecHead 
             title="Core Feature"
             heading="Core features that power our exceptional services"
-            className="text-white text-center"
+            className="text-white text-center w-200.25 mx-auto"
             titlecss="justify-center"
+            bgCss="bg-white"
           />
           </div>
 <div className="flex justify-center gap-7.25  pb-15.5 ">
