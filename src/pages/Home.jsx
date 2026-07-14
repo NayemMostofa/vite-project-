@@ -10,6 +10,8 @@ import Discover from '../components/Discover'
 import Vedio from '../components/Vedio'
 import Explore from '../components/Explore'
 import Fotter from '../components/Footer'
+import Experience from '../components/Experience'
+
 
 
 
@@ -28,6 +30,8 @@ const Home = () => {
        <Event />
        <Discover />
        <Vedio />
+       <Experience />
+       
 
 
        <Explore />
